@@ -3,8 +3,9 @@
 Made By Ice_tain
 ***
 
-# Command
+# Commands
 ### /베워
+/베워 레벨, /베워 우승...
 ***
 
 # Update History
