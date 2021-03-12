@@ -48,12 +48,14 @@ Made By Ice_tain
 
 ## 2021-02-25 - (1)
 ### Added
-* Bedwars Overall 순위 명령어 추가
 * 상태메세지에 최근 갱신된 시간 표시
+### Fixed
+* 우승 수가 원래의 우승 수보다 더 높게 나타나는 버그 수정
 ***
 
 ## 2021-02-24
 ### Added
 * 디자인 결정
 * 한국인 랭커 UUID 수집
+* Bedwars Overall 순위 명령어 추가
 ***
