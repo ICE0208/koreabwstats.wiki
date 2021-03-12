@@ -23,7 +23,7 @@ More (https://github.com/Icetain/koreabwstats/wiki/Commands-List)
 ***
 
 ## 2021-02-25 - (5)
-### Added
+### Progressed
 * 24시간 구동 완료
 ***
 
