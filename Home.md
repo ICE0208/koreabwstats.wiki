@@ -54,11 +54,13 @@ Made By Ice_tain
 ***
 
 ## 2021-02-24
-### Added
+### Progressed
 * 디자인 결정
 * 한국인 랭커 UUID 수집
+### Added
 * Bedwars Overall 순위 명령어 추가
 ***
 
 ## 2021-02-23
+### Progressed
 * 봇 제작 요청
