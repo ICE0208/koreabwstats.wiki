@@ -59,3 +59,6 @@ Made By Ice_tain
 * 한국인 랭커 UUID 수집
 * Bedwars Overall 순위 명령어 추가
 ***
+
+## 2021-02-23
+* 봇 제작 요청
