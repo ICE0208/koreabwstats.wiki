@@ -5,7 +5,7 @@ Made By Ice_tain
 
 # Commands
 ### /베워
-More (https://github.com/Icetain/koreabwstats/wiki/Commands)
+More (https://github.com/Icetain/koreabwstats/wiki/Commands-List)
 ***
 
 # Update History
