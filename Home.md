@@ -5,7 +5,7 @@ Made By Ice_tain
 
 # Commands
 ### /베워
-/베워 레벨, /베워 우승... More (https://github.com/Icetain/koreabwstats/wiki/Commands)
+More (https://github.com/Icetain/koreabwstats/wiki/Commands)
 ***
 
 # Update History
