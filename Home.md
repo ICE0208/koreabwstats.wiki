@@ -5,7 +5,7 @@ Made By Ice_tain
 
 # Commands
 ### /베워
-More(https://github.com/Icetain/koreabwstats/wiki/Commands)
+More (https://github.com/Icetain/koreabwstats/wiki/Commands)
 ***
 
 # Update History
@@ -17,7 +17,7 @@ More(https://github.com/Icetain/koreabwstats/wiki/Commands)
 
 ## 2021-03-11
 ### Added
-* 임시 프로필 사진 추가(https://bit.ly/3qGAAYo)
+* 임시 프로필 사진 추가 (https://bit.ly/3qGAAYo)
 ### Fixed
 * 봇 24시간 구동 중 플레이어의 닉네임이 변경되었을 때 순위에 변경 전 닉네임과 변경 후 닉네임이 중복되어 나타나는 오류 수정
 ***
