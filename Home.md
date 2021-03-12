@@ -17,7 +17,7 @@ Made By Ice_tain
 ## 2021-03-11
 ### Added
 * 임시 프로필 사진 추가
-### Bugs fixed
+### Fixed
 * 봇 24시간 구동 중 플레이어의 닉네임이 변경되었을 때 순위에 변경 전 닉네임과 변경 후 닉네임이 중복되어 나타나는 버그 수정
 ***
 
@@ -36,7 +36,7 @@ Made By Ice_tain
 ## 2021-02-25 - (2)
 ### Added
 * Bedwars Double 순위 명령어 추가
-### Bugs fixed
+### Fixed
 * Bedwars Solo Wins 20위 승리 수 오류 수정
 ***
 
