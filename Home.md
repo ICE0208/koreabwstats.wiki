@@ -1,6 +1,6 @@
 # koreabwstats
 ### Hypixel Korea Bedwars Ranking Bot
-Made By Ice_tain#4558
+Made By Ice_tain
 ***
 
 # Commands
