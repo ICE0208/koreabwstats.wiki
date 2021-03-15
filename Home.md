@@ -9,6 +9,12 @@ More (https://github.com/Icetain/koreabwstats/wiki/Commands-List)
 ***
 
 # Update History
+
+## 2021-03-15
+### Fixed
+* /qdqe 명령어 작동 안되는 오류 수정
+***
+
 ## 2021-03-12
 ### Added
 * 명령어 추가 ex) /qddt5
