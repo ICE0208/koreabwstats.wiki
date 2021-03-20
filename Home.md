@@ -10,6 +10,11 @@ More (https://github.com/Icetain/koreabwstats/wiki/Commands-List)
 
 # Update History
 
+## 2021-03-20
+### Added
+* 레벨 순위에서 같은 레벨일 때 경험치순으로 수정
+***
+
 ## 2021-03-15
 ### Fixed
 * /qdqe 명령어 작동 안되는 오류 수정
