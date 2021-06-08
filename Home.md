@@ -10,6 +10,18 @@ More (https://github.com/Icetain/koreabwstats/wiki/Commands-List)
 
 # Update History
 
+## 2021-06-09
+### Fixed
+* 개인 메세지를 통한 명령어 사용 차단
+### Added
+* 플레이어 리스트에 한 명 추가
+***
+
+## 2021-05-04
+### Added
+* 영어 명령어 추가 (/krbw)
+***
+
 ## 2021-03-20
 ### Added
 * 레벨 순위에서 같은 레벨일 때 경험치순으로 수정
